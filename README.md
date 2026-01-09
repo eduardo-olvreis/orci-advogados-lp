@@ -1,0 +1,1 @@
+Paleta de cores: https://coolors.co/1b263b-950707-f4f7f9-0d1b2a-ffffff
